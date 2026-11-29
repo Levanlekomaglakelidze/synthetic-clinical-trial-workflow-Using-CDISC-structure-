@@ -1,0 +1,8 @@
+I built a small clinical data workflow using entirely synthetic records. The project follows a fictional wearable-device study from a raw export through data cleaning, SDTM-style and ADaM-style mapping, and a reproducible safety summary.
+
+My favorite part was tracing a reported result back to a single record. I added a duplicate event and a missing outcome to the synthetic export, tracked both in a query log, and kept the original rows available so a reviewer can see what changed.
+
+The attached case study shows how I handled incomplete follow-up and made the analysis denominator explicit. The GitHub project includes the Python code and example outputs.
+
+#ClinicalDataManagement #ClinicalResearch #Python #CDISC
+
