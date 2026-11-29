@@ -1,0 +1,8 @@
+event_id,subject_id,onset_day,term,category,device_related,confirmed,outcome
+EV-01,DEMO-02,3,Temporary skin redness,MINOR,Y,Y,RESOLVED
+EV-02,DEMO-03,8,Mild fit discomfort,MINOR,Y,Y,RESOLVED
+EV-03,DEMO-06,6,Stopped use after skin irritation,STOP_USE,Y,Y,RESOLVED
+EV-04,DEMO-06,2,Brief strap discomfort,MINOR,Y,Y,RESOLVED
+EV-05,DEMO-09,11,Stopped use after skin irritation,STOP_USE,Y,Y,ONGOING
+EV-06,DEMO-12,17,Temporary skin redness,MINOR,Y,Y,RESOLVED
+EV-07,DEMO-14,12,Mild fit discomfort,MINOR,Y,Y,RESOLVED
