@@ -1,0 +1,15 @@
+{
+  "screened": 18,
+  "started": 15,
+  "screened_out": 3,
+  "raw_event_rows": 8,
+  "reviewed_event_rows": 7,
+  "participants_with_reviewed_event": 6,
+  "resolved_mock_queries": 2,
+  "endpoint_days": 14,
+  "evaluable": 14,
+  "with_qualifying_event": 2,
+  "without_qualifying_event": 12,
+  "unevaluable": 1,
+  "percent_event_free": 85.7
+}
